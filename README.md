@@ -1,4 +1,4 @@
-# News-Scan-AI
+# Video-Matching
 
 A powerful web application that helps verify news images by finding exactly where they appear in video footage. Instead of manually searching through long news clips, users can upload a screenshot, and the system will identify matching frames with precise timestamps.
 
